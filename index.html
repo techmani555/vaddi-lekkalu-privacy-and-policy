@@ -114,7 +114,7 @@ footer .wrap{padding:24px 3%}
  <div class="hero">
   <svg aria-hidden="true" class="art" viewBox="0 0 310 245"><use href="#protect" width="310" height="245"/></svg>
   <div>
-   <div class="date"><time datetime="2026-12-20">Last updated 20 December 2026</time></div>
+   <div class="date"><time datetime="2026-12-22">Last updated 22 December 2026</time></div>
    <h1>Privacy Policy</h1>
    <p class="intro">You can use Vaddi Lekkalu for Android without an account. Your loan records and notes are stored on your device. Here’s what happens when you back up data, share a file or use Google services.</p>
   </div>
@@ -124,7 +124,7 @@ footer .wrap{padding:24px 3%}
    <h2 id="toc-en">On this page</h2>
    <div>
     <a href="#en-records"><span aria-hidden="true">01</span>Records and proofs</a>
-    <a href="#en-reminders"><span aria-hidden="true">02</span>Loan reminders</a>
+    <a href="#en-reminders"><span aria-hidden="true">02</span>Loan and Bhaki reminders</a>
     <a href="#en-backups"><span aria-hidden="true">03</span>Backups and sharing</a>
     <a href="#en-ads"><span aria-hidden="true">04</span>Advertising and consent</a>
     <a href="#en-pro"><span aria-hidden="true">05</span>Pro purchase</a>
@@ -136,21 +136,23 @@ footer .wrap{padding:24px 3%}
   <div>
    <section id="en-records">
     <h2><span aria-hidden="true">01</span>Records and proof files</h2>
-    <p>Bhaki stores customer names, optional mobile numbers, dated shop credit and payment entries, reminders and transaction proofs on your device. These are included in your manual backup.</p>
+    <p>Bhaki stores customer names, optional mobile numbers with country codes, dated shop credit and payment entries, reminders and transaction proofs on your device. These are included in your manual backup.</p>
     <p>Android verifies your fingerprint or screen lock for optional app lock. The app stores only the on/off setting on this device and receives no fingerprint data.</p>
     <p>Vaddi Lekkalu uses the names, places, loan amounts, dates, rates, payments and additional lending you enter to calculate interest, track balances and prepare EMI schedules. You can also save personal notes and remarks. Only enter information about other people that you have permission to use.</p>
     <p>The app keeps saved records, earlier versions, notes and settings in private Android app storage. When you take a photo or select an image or PDF as proof, the app keeps a private copy so you can open it again. Earlier versions may still contain details or attachments you have edited or removed.</p>
     <p>Vaddi Lekkalu does not upload your records to a developer server, sell them or provide their contents to advertising services. It calculates amounts and records payments for your reference. It does not issue loans or transfer money.</p>
    </section>
    <section id="en-reminders">
-    <h2><span aria-hidden="true">02</span>Loan reminders</h2>
-    <p>The app schedules reminders on your device and can reschedule them after a restart. If you allow notifications, a name and due date may appear on the lock screen. Turn off reminders for a record or use Android notification settings to hide details or block notifications.</p>
+    <h2><span aria-hidden="true">02</span>Loan and Bhaki reminders</h2>
+    <p>The app schedules loan and Bhaki reminders on your device at your chosen times and can reschedule them after a restart. If you allow notifications, a name and due date may appear on the lock screen. Turn off reminders for a record or use Android notification settings to hide details or block notifications.</p>
    </section>
    <section id="en-backups">
     <h2><span aria-hidden="true">03</span>Backups and sharing</h2>
     <p><strong>Android backup.</strong> Depending on your device settings, Android may back up or transfer app data. The app excludes its proof files from Android cloud backup and device transfer.</p>
     <p><strong>Manual backups.</strong> ZIP backups can contain photos, PDFs, notes, records, payments, earlier versions, EMI schedules, settings and reminders, including archived reminder data.</p>
     <p class="warning"><strong>Keep your backup password safe.</strong> When you set a password during export, the app encrypts each file in the ZIP with AES-256. File names and sizes remain visible. The app does not save your password and cannot recover it. You need the same password to restore the backup. Older ZIP and JSON backups exported without a password remain readable by anyone with a copy.</p>
+    <p><strong>PDF proofs.</strong> For Borrow/Lend and Bhaki reports, “Include proofs in PDF” is off by default. If you turn it on, recipients can see attached photos and PDF pages. Bhaki PDFs and images can show the customer’s name and mobile number with country code even when proofs are off.</p>
+    <p><strong>Before you share.</strong> PDF and image filenames can reveal the name on the record and the export date. Your backup password does not protect these reports. Check the file and the recipient before sharing.</p>
     <p>Choose a private storage location and import only trusted files. Importing restores data to your device and may add copies. When you export a backup, share an image or PDF, or open a proof in another app, the destination app, recipient or storage provider you choose may keep a copy, including in the cloud.</p>
    </section>
    <section id="en-ads">
@@ -165,13 +167,13 @@ footer .wrap{padding:24px 3%}
    </section>
    <section id="en-services">
     <h2><span aria-hidden="true">06</span>Diagnostics and external services</h2>
-    <p>The app writes error types and shortened messages with digits masked to the Android device log for troubleshooting. Android manages how long these logs remain. Google Play services may retrieve fonts for the app. Opening YouTube or Google Play takes you to services with their own data practices. See <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
+    <p>The app writes error types and shortened messages with digits masked to the Android device log for troubleshooting. Android manages how long these logs remain. Google Play services may retrieve fonts for the app. YouTube, Google Play, WhatsApp and other apps you choose for sharing handle information under their own policies. See <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
     <p>GitHub Pages hosts this policy and logs visitors’ IP addresses for security. This page uses no analytics or advertising scripts. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
    </section>
    <section id="en-delete">
     <h2><span aria-hidden="true">07</span>How to delete your data</h2>
     <p><strong>Individual items.</strong> Saved data stays on the device until you remove it. Delete loans in Records, saved schedules in EMI and personal notes in Notes. To remove a record’s history, delete the whole record. The app checks for unused proof files older than 24 hours when it starts and removes them during cleanup.</p>
-    <p><strong>All local data.</strong> In Android, open <strong>Settings → Apps → Vaddi Lekkalu → Storage → Clear data</strong>, or uninstall the app. Menu names vary by device. This removes the app’s local copies. The developer cannot recover them for you.</p>
+    <p><strong>All local data.</strong> In Android, open <strong>Settings → Apps → Vaddi Lekkalu → Storage → Clear data</strong>, or uninstall the app. Menu names vary by device. This removes the app’s local copies, including Bhaki records. The developer cannot recover them for you.</p>
     <p><strong>Other copies.</strong> Separately remove original files, exports and backups from the places you saved them. Android may restore backed-up data during reinstall. Copies held by recipients, Google or other services follow their own retention policies.</p>
    </section>
    <section id="en-contact" class="contact">
@@ -187,7 +189,7 @@ footer .wrap{padding:24px 3%}
  <div class="hero">
   <svg aria-hidden="true" class="art" viewBox="0 0 310 245"><use href="#protect" width="310" height="245"/></svg>
   <div>
-   <div class="date"><time datetime="2026-12-20">చివరి మార్పు 20 డిసెంబర్ 2026</time></div>
+   <div class="date"><time datetime="2026-12-22">చివరి మార్పు 22 డిసెంబర్ 2026</time></div>
    <h1>గోప్యతా విధానం</h1>
    <p class="intro">Androidలో వడ్డీ లెక్కలు (Vaddi Lekkalu) యాప్ వాడటానికి ప్రత్యేక ఖాతా అవసరం లేదు. మీ రుణ రికార్డులు, నోట్స్ మీ పరికరంలో ఉంటాయి. బ్యాకప్‌లు, ఫైళ్ల షేరింగ్, Google సేవలకు సంబంధించిన వివరాలు ఇక్కడ చూడవచ్చు.</p>
   </div>
@@ -197,7 +199,7 @@ footer .wrap{padding:24px 3%}
    <h2 id="toc-te">ఈ పేజీలో</h2>
    <div>
     <a href="#te-records"><span aria-hidden="true">01</span>రికార్డులు, ఆధారాలు</a>
-    <a href="#te-reminders"><span aria-hidden="true">02</span>రుణ రిమైండర్లు</a>
+    <a href="#te-reminders"><span aria-hidden="true">02</span>రుణాలు, బాకీల రిమైండర్లు</a>
     <a href="#te-backups"><span aria-hidden="true">03</span>బ్యాకప్‌లు, షేరింగ్</a>
     <a href="#te-ads"><span aria-hidden="true">04</span>ప్రకటనలు, సమ్మతి</a>
     <a href="#te-pro"><span aria-hidden="true">05</span>ప్రో కొనుగోలు</a>
@@ -209,21 +211,23 @@ footer .wrap{padding:24px 3%}
   <div>
    <section id="te-records">
     <h2><span aria-hidden="true">01</span>రికార్డులు, ఆధారాలు</h2>
-    <p>బాకీ ఖాతాలో కస్టమర్ పేరు, ఐచ్ఛిక మొబైల్ నంబర్, తేదీలతో బాకీలు, చెల్లింపులు, రిమైండర్లు, లావాదేవీల ఆధారాలు మీ పరికరంలో ఉంటాయి. మీరు తీసుకునే బ్యాకప్‌లో ఇవి కూడా ఉంటాయి.</p>
+    <p>బాకీ ఖాతాలో కస్టమర్ పేరు, మీరు ఇస్తే దేశం కోడ్‌తో సహా మొబైల్ నంబర్, తేదీలతో బాకీలు, చెల్లింపులు, రిమైండర్లు, లావాదేవీల ఆధారాలు మీ పరికరంలో ఉంటాయి. మీరు తీసుకునే బ్యాకప్‌లో ఇవి కూడా ఉంటాయి.</p>
     <p>యాప్ లాక్ కోసం వేలిముద్ర లేదా స్క్రీన్ లాక్‌ను Android తనిఖీ చేస్తుంది. ఈ పరికరంలో యాప్ లాక్ ఆన్‌లో ఉందా లేదా అనే సెట్టింగ్ మాత్రమే యాప్ భద్రపరుస్తుంది. వేలిముద్ర డేటా యాప్‌కు అందదు.</p>
     <p>వడ్డీ లెక్కలు యాప్‌లో మీరు నమోదు చేసే పేర్లు, ఊర్లు, రుణ మొత్తాలు, తేదీలు, వడ్డీ రేట్లు, చెల్లింపులు, అదనంగా ఇచ్చిన మొత్తాలను ఉపయోగించి వడ్డీ, బకాయి లెక్కిస్తాం. ఈఎంఐ షెడ్యూల్‌లను తయారు చేస్తాం. మీరు వ్యక్తిగత నోట్స్, వ్యాఖ్యలు కూడా సేవ్ చేయవచ్చు. ఇతరుల వివరాలు నమోదు చేయడానికి వారి అనుమతి తీసుకోండి.</p>
     <p>మీరు సేవ్ చేసిన రికార్డులు, వాటి పాత వెర్షన్లు, నోట్స్, సెట్టింగ్‌లు మీ పరికరంలో యాప్‌కు కేటాయించిన ప్రైవేట్ నిల్వలో ఉంటాయి. ఆధారంగా ఫోటో తీసినా, చిత్రం లేదా PDF ఎంచుకున్నా మళ్లీ తెరవడానికి యాప్ ఒక కాపీని ఉంచుతుంది. మీరు మార్చిన లేదా తీసివేసిన వివరాలు, ఫైళ్లు పాత వెర్షన్లలో ఉండవచ్చు.</p>
     <p>మీ రికార్డులను డెవలపర్ సర్వర్‌కు పంపడం, విక్రయించడం లేదా ప్రకటనల సేవలకు అందించడం జరగదు. ఈ యాప్ మీ లెక్కలు, చెల్లింపుల వివరాలు నమోదు చేయడానికి మాత్రమే. యాప్ ద్వారా రుణాలు ఇవ్వడం లేదా డబ్బు బదిలీ చేయడం జరగదు.</p>
    </section>
    <section id="te-reminders">
-    <h2><span aria-hidden="true">02</span>రుణ రిమైండర్లు</h2>
-    <p>రిమైండర్లను యాప్ మీ పరికరంలోనే ఏర్పాటు చేస్తుంది. పరికరం మళ్లీ ఆన్ అయినప్పుడు వాటిని తిరిగి ఏర్పాటు చేయగలదు. నోటిఫికేషన్లకు అనుమతి ఇస్తే పేరు, గడువు తేదీ లాక్ స్క్రీన్‌పై కనిపించవచ్చు. రికార్డులో రిమైండర్లు ఆపవచ్చు. Android నోటిఫికేషన్ సెట్టింగ్‌లలో వివరాలు దాచవచ్చు లేదా నోటిఫికేషన్లు ఆపవచ్చు.</p>
+    <h2><span aria-hidden="true">02</span>రుణాలు, బాకీల రిమైండర్లు</h2>
+    <p>మీరు ఎంచుకున్న సమయాలకు రుణాలు, బాకీల రిమైండర్లను యాప్ మీ పరికరంలోనే ఏర్పాటు చేస్తుంది. పరికరం మళ్లీ ఆన్ అయినప్పుడు వాటిని తిరిగి ఏర్పాటు చేయగలదు. నోటిఫికేషన్లకు అనుమతి ఇస్తే పేరు, గడువు తేదీ లాక్ స్క్రీన్‌పై కనిపించవచ్చు. రికార్డులో రిమైండర్లు ఆపవచ్చు. Android నోటిఫికేషన్ సెట్టింగ్‌లలో వివరాలు దాచవచ్చు లేదా నోటిఫికేషన్లు ఆపవచ్చు.</p>
    </section>
    <section id="te-backups">
     <h2><span aria-hidden="true">03</span>బ్యాకప్‌లు, షేరింగ్</h2>
     <p><strong>Android బ్యాకప్.</strong> మీ పరికరం సెట్టింగ్‌లను బట్టి Android యాప్ డేటాను బ్యాకప్ చేయవచ్చు లేదా మరో పరికరానికి పంపవచ్చు. Android క్లౌడ్ బ్యాకప్‌లో, పరికరాల మధ్య బదిలీలో యాప్ భద్రపరిచిన ఆధారాల ఫైళ్లు ఉండవు.</p>
     <p><strong>మీరు సేవ్ చేసే బ్యాకప్‌లు.</strong> ZIP బ్యాకప్‌లో ఫోటోలు, PDFలు, నోట్స్, రికార్డులు, చెల్లింపులు, పాత వెర్షన్లు, ఈఎంఐ షెడ్యూల్‌లు, సెట్టింగ్‌లు, రిమైండర్లు, పాత రిమైండర్ల వివరాలు ఉండవచ్చు.</p>
     <p class="warning"><strong>బ్యాకప్ పాస్‌వర్డ్‌ను భద్రంగా ఉంచండి.</strong> ఎగుమతి చేసేటప్పుడు మీరు పెట్టిన పాస్‌వర్డ్‌తో ZIPలోని ప్రతి ఫైల్‌ను యాప్ AES-256తో ఎన్‌క్రిప్ట్ చేస్తుంది. ఫైళ్ల పేర్లు, పరిమాణాలు కనిపిస్తాయి. యాప్ మీ పాస్‌వర్డ్‌ను సేవ్ చేయదు. మర్చిపోతే తిరిగి పొందలేరు. బ్యాకప్ తెరవడానికి అదే పాస్‌వర్డ్ అవసరం. పాస్‌వర్డ్ లేకుండా గతంలో సేవ్ చేసిన ZIP, JSON ఫైళ్లను వాటి కాపీ ఉన్న ఎవరైనా చదవగలరు.</p>
+    <p><strong>PDFలో ఆధారాలు.</strong> ఇచ్చిన, తీసుకున్న అప్పులు, బాకీ రిపోర్టుల్లో “PDFలో ఆధారాలు చేర్చండి” ఎంపిక మొదట ఆఫ్‌లో ఉంటుంది. దాన్ని ఎంచుకుంటే రికార్డుకు జత చేసిన ఫోటోలు, PDF పేజీలు గ్రహీతలకు కనిపిస్తాయి. ఆధారాలు చేర్చకపోయినా బాకీ PDFలు, చిత్రాల్లో కస్టమర్ పేరు, దేశం కోడ్‌తో సహా మొబైల్ నంబర్ కనిపించవచ్చు.</p>
+    <p><strong>పంచుకునే ముందు.</strong> PDF, చిత్రాల ఫైల్ పేర్లలో రికార్డులోని పేరు, ఎగుమతి తేదీ కనిపించవచ్చు. బ్యాకప్ పాస్‌వర్డ్ ఈ రిపోర్టులకు వర్తించదు. పంచుకునే ముందు ఫైల్‌ను, ఎవరికి పంపుతున్నారో తనిఖీ చేయండి.</p>
     <p>బ్యాకప్‌ను భద్రమైన చోట ఉంచండి. నమ్మకమైన ఫైళ్లను మాత్రమే దిగుమతి చేసుకోండి. ఇలా చేసినప్పుడు మీ పరికరంలో డేటా తిరిగి చేరుతుంది. ఒకే రికార్డుకు ఒకటి కంటే ఎక్కువ కాపీలు ఏర్పడవచ్చు. బ్యాకప్ ఎగుమతి చేసినా, చిత్రం లేదా PDF పంచుకున్నా, మరో యాప్‌లో ఆధారం తెరిచినా మీరు ఎంచుకున్న యాప్, సేవ లేదా గ్రహీత ఆ ఫైల్‌ను తమ వద్ద లేదా క్లౌడ్‌లో ఉంచుకోవచ్చు.</p>
    </section>
    <section id="te-ads">
@@ -238,13 +242,13 @@ footer .wrap{padding:24px 3%}
    </section>
    <section id="te-services">
     <h2><span aria-hidden="true">06</span>లోపాల సమాచారం, ఇతర సేవలు</h2>
-    <p>సమస్యలను గుర్తించడానికి లోపం రకాన్ని, అంకెలు దాచిన సంక్షిప్త సందేశాన్ని యాప్ Android లాగ్‌లో నమోదు చేస్తుంది. ఇవి ఎంతకాలం ఉంటాయో Android నిర్ణయిస్తుంది. యాప్‌కు అవసరమైన ఫాంట్లను Google Play సేవలు డౌన్‌లోడ్ చేయవచ్చు. YouTube లేదా Google Play తెరిచినప్పుడు ఆయా సేవల విధానాలు వర్తిస్తాయి. <a href="https://policies.google.com/privacy?hl=te">Google గోప్యతా విధానం</a> చూడండి.</p>
+    <p>సమస్యలను గుర్తించడానికి లోపం రకాన్ని, అంకెలు దాచిన సంక్షిప్త సందేశాన్ని యాప్ Android లాగ్‌లో నమోదు చేస్తుంది. ఇవి ఎంతకాలం ఉంటాయో Android నిర్ణయిస్తుంది. యాప్‌కు అవసరమైన ఫాంట్లను Google Play సేవలు డౌన్‌లోడ్ చేయవచ్చు. YouTube, Google Play, WhatsApp, మీరు పంచుకోవడానికి ఎంచుకునే ఇతర యాప్‌లకు వాటి సొంత గోప్యతా విధానాలు వర్తిస్తాయి. <a href="https://policies.google.com/privacy?hl=te">Google గోప్యతా విధానం</a> చూడండి.</p>
     <p>ఈ పేజీని అందించే GitHub Pages భద్రత కోసం సందర్శకుల IP చిరునామాలను నమోదు చేస్తుంది. ఈ పేజీలో విశ్లేషణ లేదా ప్రకటనల స్క్రిప్ట్‌లు లేవు. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub గోప్యతా ప్రకటన</a> చూడండి.</p>
    </section>
    <section id="te-delete">
     <h2><span aria-hidden="true">07</span>మీ డేటాను ఎలా తొలగించాలి</h2>
     <p><strong>విడివిడిగా తొలగించడానికి</strong> మీరు తొలగించే వరకు సేవ్ చేసిన డేటా పరికరంలో ఉంటుంది. రికార్డుల్లో రుణాలను, ఈఎంఐలో షెడ్యూల్‌లను, నోట్స్‌లో వ్యక్తిగత నోట్స్‌ను తొలగించవచ్చు. పాత వెర్షన్లు కూడా తీసివేయడానికి మొత్తం రికార్డును తొలగించండి. యాప్ ప్రారంభమైనప్పుడు 24 గంటల కంటే పాతవి, ఏ రికార్డుకూ అనుసంధానం కాని ఆధారాల ఫైళ్లను గుర్తించి తొలగిస్తుంది.</p>
-    <p><strong>స్థానిక డేటా మొత్తం తొలగించడానికి</strong> Androidలో <strong>సెట్టింగ్‌లు → యాప్‌లు → వడ్డీ లెక్కలు → నిల్వ → డేటా తొలగించండి</strong> ఎంచుకోండి లేదా యాప్‌ను అన్‌ఇన్‌స్టాల్ చేయండి. పరికరాన్ని బట్టి మెనూ పేర్లు మారవచ్చు. పరికరంలో యాప్ ఉంచిన కాపీలు తొలగిపోతాయి. డెవలపర్ వాటిని తిరిగి అందించలేరు.</p>
+    <p><strong>స్థానిక డేటా మొత్తం తొలగించడానికి</strong> Androidలో <strong>సెట్టింగ్‌లు → యాప్‌లు → వడ్డీ లెక్కలు → నిల్వ → డేటా తొలగించండి</strong> ఎంచుకోండి లేదా యాప్‌ను అన్‌ఇన్‌స్టాల్ చేయండి. పరికరాన్ని బట్టి మెనూ పేర్లు మారవచ్చు. బాకీ రికార్డులతో సహా పరికరంలో యాప్ ఉంచిన కాపీలు తొలగిపోతాయి. డెవలపర్ వాటిని తిరిగి అందించలేరు.</p>
     <p><strong>ఇతర కాపీలు</strong> అసలు ఫైళ్లు, ఎగుమతి చేసిన ఫైళ్లు, బ్యాకప్‌లు సేవ్ చేసిన చోట వాటిని విడిగా తొలగించండి. యాప్‌ను మళ్లీ ఇన్‌స్టాల్ చేస్తే Android బ్యాకప్ నుంచి డేటాను తిరిగి తీసుకురావచ్చు. గ్రహీతలు, Google, ఇతర సేవల వద్ద ఉన్న కాపీలకు వారి నిల్వ విధానాలు వర్తిస్తాయి.</p>
    </section>
    <section id="te-contact" class="contact">
